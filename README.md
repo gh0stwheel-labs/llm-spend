@@ -2,7 +2,7 @@
 
 A platform team gets six AI bills. Finance wants to know what changed this week, which team owns the increase, and how much spend still lacks an owner. Meterbook answers those questions from batch exports without putting a proxy in the inference path.
 
-**[Explore the live dashboard](https://utisetur.github.io/llm-spend/)** or open [index.html](index.html) locally after cloning. The checked-in report works offline. Filter by team, switch between channels and models, or click a row name to trace a charge back to its file and line.
+**[Explore the live dashboard](https://gh0stwheel-labs.github.io/llm-spend/)** or open [index.html](index.html) locally after cloning. The checked-in report works offline. Filter by team, switch between channels and models, or click a row name to trace a charge back to its file and line.
 
 ![Dashboard showing weekly AI charges and the largest change](preview.png)
 
