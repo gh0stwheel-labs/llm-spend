@@ -1,0 +1,43 @@
+day,channel,model,resource,usd_cents
+2025-09-01,Bedrock,Claude Sonnet,search,2340
+2025-09-02,Bedrock,Claude Sonnet,search,2450
+2025-09-03,Bedrock,Claude Sonnet,search,2210
+2025-09-04,Bedrock,Claude Sonnet,search,2600
+2025-09-05,Bedrock,Claude Sonnet,search,2830
+2025-09-06,Bedrock,Claude Sonnet,search,1950
+2025-09-07,Bedrock,Claude Sonnet,search,1880
+2025-09-08,Bedrock,Claude Sonnet,search,2860
+2025-09-09,Bedrock,Claude Sonnet,search,3200
+2025-09-10,Bedrock,Claude Sonnet,search,4980
+2025-09-11,Bedrock,Claude Sonnet,search,5620
+2025-09-12,Bedrock,Claude Sonnet,search,5320
+2025-09-13,Bedrock,Claude Sonnet,search,4310
+2025-09-14,Bedrock,Claude Sonnet,search,4480
+2025-09-01,Azure OpenAI,GPT-4o,assist,1840
+2025-09-02,Azure OpenAI,GPT-4o,assist,1700
+2025-09-03,Azure OpenAI,GPT-4o,assist,1650
+2025-09-04,Azure OpenAI,GPT-4o,assist,1980
+2025-09-05,Azure OpenAI,GPT-4o,assist,1950
+2025-09-06,Azure OpenAI,GPT-4o,assist,1430
+2025-09-07,Azure OpenAI,GPT-4o,assist,1200
+2025-09-08,Azure OpenAI,GPT-4o,assist,1910
+2025-09-09,Azure OpenAI,GPT-4o,assist,1860
+2025-09-10,Azure OpenAI,GPT-4o,assist,1810
+2025-09-11,Azure OpenAI,GPT-4o,assist,2010
+2025-09-12,Azure OpenAI,GPT-4o,assist,2280
+2025-09-13,Azure OpenAI,GPT-4o,assist,1600
+2025-09-14,Azure OpenAI,GPT-4o,assist,1580
+2025-09-01,Vertex AI,Gemini Pro,etl,1320
+2025-09-02,Vertex AI,Gemini Pro,etl,1480
+2025-09-03,Vertex AI,Gemini Pro,etl,1260
+2025-09-04,Vertex AI,Gemini Pro,etl,1480
+2025-09-05,Vertex AI,Gemini Pro,etl,1620
+2025-09-06,Vertex AI,Gemini Pro,etl,1020
+2025-09-07,Vertex AI,Gemini Pro,etl,1040
+2025-09-08,Vertex AI,Gemini Pro,etl,1460
+2025-09-09,Vertex AI,Gemini Pro,etl,1350
+2025-09-10,Vertex AI,Gemini Pro,etl,1570
+2025-09-11,Vertex AI,Gemini Pro,etl,1620
+2025-09-12,Vertex AI,Gemini Pro,etl,1460
+2025-09-13,Vertex AI,Gemini Pro,etl,1140
+2025-09-14,Vertex AI,Gemini Pro,etl,1200

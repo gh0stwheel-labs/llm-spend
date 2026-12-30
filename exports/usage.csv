@@ -1,0 +1,71 @@
+day,channel,model,resource,input_tokens
+2025-09-01,Bedrock,Claude Sonnet,search,320000
+2025-09-02,Bedrock,Claude Sonnet,search,340000
+2025-09-03,Bedrock,Claude Sonnet,search,310000
+2025-09-04,Bedrock,Claude Sonnet,search,360000
+2025-09-05,Bedrock,Claude Sonnet,search,390000
+2025-09-06,Bedrock,Claude Sonnet,search,280000
+2025-09-07,Bedrock,Claude Sonnet,search,270000
+2025-09-08,Bedrock,Claude Sonnet,search,395000
+2025-09-09,Bedrock,Claude Sonnet,search,410000
+2025-09-10,Bedrock,Claude Sonnet,search,800000
+2025-09-11,Bedrock,Claude Sonnet,search,890000
+2025-09-12,Bedrock,Claude Sonnet,search,850000
+2025-09-13,Bedrock,Claude Sonnet,search,720000
+2025-09-14,Bedrock,Claude Sonnet,search,730000
+2025-09-01,Azure OpenAI,GPT-4o,assist,440000
+2025-09-02,Azure OpenAI,GPT-4o,assist,400000
+2025-09-03,Azure OpenAI,GPT-4o,assist,390000
+2025-09-04,Azure OpenAI,GPT-4o,assist,510000
+2025-09-05,Azure OpenAI,GPT-4o,assist,490000
+2025-09-06,Azure OpenAI,GPT-4o,assist,320000
+2025-09-07,Azure OpenAI,GPT-4o,assist,300000
+2025-09-08,Azure OpenAI,GPT-4o,assist,450000
+2025-09-09,Azure OpenAI,GPT-4o,assist,440000
+2025-09-10,Azure OpenAI,GPT-4o,assist,450000
+2025-09-11,Azure OpenAI,GPT-4o,assist,510000
+2025-09-12,Azure OpenAI,GPT-4o,assist,580000
+2025-09-13,Azure OpenAI,GPT-4o,assist,390000
+2025-09-14,Azure OpenAI,GPT-4o,assist,380000
+2025-09-01,Vertex AI,Gemini Pro,etl,710000
+2025-09-02,Vertex AI,Gemini Pro,etl,730000
+2025-09-03,Vertex AI,Gemini Pro,etl,680000
+2025-09-04,Vertex AI,Gemini Pro,etl,740000
+2025-09-05,Vertex AI,Gemini Pro,etl,770000
+2025-09-06,Vertex AI,Gemini Pro,etl,580000
+2025-09-07,Vertex AI,Gemini Pro,etl,590000
+2025-09-08,Vertex AI,Gemini Pro,etl,720000
+2025-09-09,Vertex AI,Gemini Pro,etl,690000
+2025-09-10,Vertex AI,Gemini Pro,etl,750000
+2025-09-11,Vertex AI,Gemini Pro,etl,790000
+2025-09-12,Vertex AI,Gemini Pro,etl,720000
+2025-09-13,Vertex AI,Gemini Pro,etl,610000
+2025-09-14,Vertex AI,Gemini Pro,etl,630000
+2025-09-01,OpenAI,GPT-4o,triage,210000
+2025-09-02,OpenAI,GPT-4o,triage,230000
+2025-09-03,OpenAI,GPT-4o,triage,240000
+2025-09-04,OpenAI,GPT-4o,triage,260000
+2025-09-05,OpenAI,GPT-4o,triage,240000
+2025-09-06,OpenAI,GPT-4o,triage,205000
+2025-09-07,OpenAI,GPT-4o,triage,200000
+2025-09-08,OpenAI,GPT-4o,triage,255000
+2025-09-09,OpenAI,GPT-4o,triage,220000
+2025-09-10,OpenAI,GPT-4o,triage,235000
+2025-09-11,OpenAI,GPT-4o,triage,270000
+2025-09-12,OpenAI,GPT-4o,triage,260000
+2025-09-13,OpenAI,GPT-4o,triage,215000
+2025-09-14,OpenAI,GPT-4o,triage,225000
+2025-09-01,Gemini,Gemini Pro,index,150000
+2025-09-02,Gemini,Gemini Pro,index,160000
+2025-09-03,Gemini,Gemini Pro,index,170000
+2025-09-04,Gemini,Gemini Pro,index,175000
+2025-09-05,Gemini,Gemini Pro,index,170000
+2025-09-06,Gemini,Gemini Pro,index,130000
+2025-09-07,Gemini,Gemini Pro,index,110000
+2025-09-08,Gemini,Gemini Pro,index,160000
+2025-09-09,Gemini,Gemini Pro,index,180000
+2025-09-10,Gemini,Gemini Pro,index,185000
+2025-09-11,Gemini,Gemini Pro,index,210000
+2025-09-12,Gemini,Gemini Pro,index,205000
+2025-09-13,Gemini,Gemini Pro,index,165000
+2025-09-14,Gemini,Gemini Pro,index,160000
