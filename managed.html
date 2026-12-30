@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" data-mode="sandbox">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Meterbook · Managed gateway</title>
+<link rel="stylesheet" href="style.css">
+<header><nav><b><span class="logo"><i></i><i></i><i></i></span>Meterbook</b><a href="index.html">Spend report →</a></nav></header>
+<main id="managed">
+<div class="row title"><div><h1>Managed gateway</h1><p id="intro">Browser simulation · Fictional keys and charges reset on reload.</p></div><span id="mode">Sandbox</span></div>
+<article class="pad" id="flow"><h2>Internal key → Gateway → Mock provider</h2>
+<p>The gateway checks the internal key and resolves its owner and uses a <b>server-held provider credential</b> upstream. The ledger records key IDs and usage. <span id="hint">Run the Python server to try credential checks locally.</span></p></article>
+<article class="pad" hidden id="login"><h2>Operator access</h2><form id="unlock"><label>Operator token from the local terminal<input type="password" id="operator" required autocomplete="off"></label><button>Unlock</button></form></article>
+<div id="feedback" role="status"></div>
+<div id="workspace">
+<article class="pad"><h2>Issue an internal key</h2><p>Team is required. Leave engineer or project blank for shared access.</p>
+<form id="issue">
+<label>Team<input name="team" required maxlength="64" value="Search"></label>
+<label>Engineer<input name="engineer" maxlength="64" value="Alex"></label>
+<label>Project<input name="project" maxlength="64" value="RAG Assistant"></label>
+<label>Environment<select name="environment"><option>Development</option><option>Production</option></select></label>
+<button>Issue key</button></form></article>
+<article class="pad"><h2>Run a request</h2>
+<p id="instructions">Issue a key above to fill this field. Use only fictional sandbox keys.</p>
+<form id="invoke"><label style="flex:2">Internal key<input id="bearer" required autocomplete="off" placeholder="Issue a key first"></label>
+<label>Mock task<select id="task"><option value="search">Document search · $0.14</option><option value="summary">Summarize · $0.38</option></select></label>
+<button>Send request</button></form></article>
+<article><div class="row"><h2>Key registry</h2><small>Rotation immediately revokes the old key.</small></div>
+<div class="scroll"><table><thead><tr><th>Key ID</th><th>Team</th><th>Engineer</th><th>Project</th><th>Environment</th><th>Access</th></tr></thead><tbody id="registry"></tbody></table></div></article>
+<div class="row title"><h2>Invocation ledger</h2><label>Scope <select id="filter"></select></label></div>
+<section id="stats"></section>
+<article class="scroll"><table><thead><tr><th>Invocation / key</th><th>Owner</th><th>Task</th><th>Status</th><th>Input</th><th>Output</th><th>Mock USD</th></tr></thead><tbody id="ledger"></tbody></table></article>
+<footer><p>Fixed mock usage per task. Charges are independent of the historical spend report. A named key tracks its assigned owner, not the identity of the person holding it.</p></footer>
+</div></main>
+<script src="managed.js"></script>
+</html>

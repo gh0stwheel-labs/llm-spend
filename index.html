@@ -3,58 +3,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Meterbook · AI spending</title>
-<style>
-*{box-sizing:border-box}
-body{margin:0;background:#f5f6f8;color:#192334;font:15px -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
-main,nav{max-width:1140px;margin:auto;padding:0 24px}
-header{background:#142035;color:white}
-nav,.row,.legend,section{display:flex;align-items:center;justify-content:space-between;gap:16px}
-nav{height:66px;font-size:19px;letter-spacing:-.6px}
-nav b{display:flex;align-items:center;gap:10px}
-nav small{color:#dae1ef;letter-spacing:0}
-.logo{display:flex;gap:3px;align-items:end;transform:skew(-13deg)}
-.logo i{width:6px;height:13px;background:#9bf4cd}
-.logo i:nth-child(2){height:20px}.logo i:last-child{height:26px}
-h1{font-size:34px;letter-spacing:-1.4px;margin:0 0 6px}
-h2{font-size:18px;letter-spacing:-.45px;margin:0}
-p,small,th,label,.legend{color:#58657b;font-size:13px;font-weight:450}
-p{margin:0;line-height:1.55}
-.title{margin:34px 0 24px}
-select,button{font:inherit;color:inherit;background:white;border:1px solid #d4dae3;border-radius:7px;padding:9px 12px;cursor:pointer}
-select{margin-left:8px;color:#192334}
-article,section{background:white;border:1px solid #dfe3ea;border-radius:14px;margin-bottom:18px;overflow:hidden}
-section{gap:0;align-items:stretch}
-section div{flex:1;padding:22px 24px;border-left:1px solid #e6e9ef}
-section div:first-child{border:0}
-strong{display:block;font-size:29px;letter-spacing:-1px;margin:8px 0 4px}
-article>.row{padding:21px 24px 12px}
-.legend{justify-content:start;flex-wrap:wrap}
-.legend span:before{content:'';display:inline-block;background:#c7d3ec;width:10px;height:10px;border-radius:3px;margin-right:7px}
-.legend span+span:before{background:#345dea}
-#chart{display:flex;gap:8px;padding:12px 24px 20px}
-.day{flex:1;min-width:0;text-align:center}
-.bars{height:143px;display:flex;align-items:end;gap:4px;justify-content:center;border-bottom:1px solid #dde3ef;background:repeating-linear-gradient(to top,transparent 0 46px,#edf0f6 46px 47px)}
-.bar{background:#c7d3ec;width:28%;max-width:42px;border-radius:5px 5px 0 0;position:relative}
-.bar+div{background:#345dea}
-.bar span{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;padding-bottom:5px}
-.day small{display:block;margin-top:8px}
-.scroll{overflow:auto}
-table{border-collapse:collapse;width:100%;text-align:right;white-space:nowrap;font-size:14px}
-th,td{padding:12px 24px;border-bottom:1px solid #ebedf2}
-th{background:#f8f9fc;font-size:12px}
-td:first-child,th:first-child{text-align:left}
-tr:last-child td{border:0}
-td button{border:0;padding:2px 0;color:#284fc9;font-weight:600}
-button:hover{text-decoration:underline}
-#note{padding:13px 24px;background:#eef3ff;color:#253f82}
-dialog{border:0;border-radius:14px;padding:22px;width:min(760px,95vw);color:inherit}
-dialog::backdrop{background:#12234380}
-dialog p{margin:12px 0}
-footer{padding:0 0 28px}
-@media(max-width:900px){.bar span{display:none}section{display:grid;grid-template-columns:1fr 1fr}section div{padding:14px}strong{font-size:22px}}
-@media(max-width:620px){main,nav{padding:0 12px}.title,article>.row{align-items:start;flex-direction:column}.title{margin:22px 0 16px}h1{font-size:28px}th,td{padding:11px 12px}#chart{padding:10px 12px 16px;gap:3px}.bar{width:39%}small,.legend{font-size:12px}}
-</style>
-<header><nav><b><span class="logo"><i></i><i></i><i></i></span>Meterbook</b><small>Demo workspace · USD</small></nav></header>
+<link rel="stylesheet" href="style.css">
+<header><nav><b><span class="logo"><i></i><i></i><i></i></span>Meterbook</b><a href="managed.html">Managed gateway →</a></nav></header>
 <main>
 <div class="row title"><div><h1>AI spending</h1><p>Sep 8–14, 2025 compared with Sep 1–7</p></div>
 <label>Team <select id="team"><option value="">All teams</option></select></label></div>
